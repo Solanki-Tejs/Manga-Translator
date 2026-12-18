@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "modelId": "MANGA_OCR_ONNX",
+      "displayName": "Manga OCR ONNX (INT8 + KV Cache)",
+      "version": "1.0.0-int8-kv",
+      "license": "Apache-2.0",
+      "sourceLabel": "kha-white/manga-ocr-base, onnx-community/manga-ocr-base-ONNX, salasebas/manga-ocr-kv-cache-onnx",
+      "directoryName": "manga_ocr_onnx",
+      "artifacts": [
+        {
+          "fileName": "encoder_model_int8.onnx",
+          "url": "https://huggingface.co/onnx-community/manga-ocr-base-ONNX/resolve/main/onnx/encoder_model_int8.onnx",
+          "sizeBytes": 86967767,
+          "sha256": "ddd1af56963093795705fa38da6ce7e6567d1658e7c7359db7e13fcd37dbf279"
+        },
+        {
+          "fileName": "cross_kv_int8.onnx",
+          "url": "https://huggingface.co/salasebas/manga-ocr-kv-cache-onnx/resolve/main/onnx/cross_kv_int8.onnx",
+          "sizeBytes": 2389268,
+          "sha256": "a62312b4e653d33e141520e1e9dd8963c9125f21b34148615a9ce9ea818d81da"
+        },
+        {
+          "fileName": "decoder_step_int8.onnx",
+          "url": "https://huggingface.co/salasebas/manga-ocr-kv-cache-onnx/resolve/main/onnx/decoder_step_int8.onnx",
+          "sizeBytes": 27161998,
+          "sha256": "c0a6c8c8b14f8a5b7550b049e026d53bc2401c53c4ff7b883d6ac4d799701333"
+        },
+        {
+          "fileName": "vocab.txt",
+          "url": "https://huggingface.co/kha-white/manga-ocr-base/resolve/main/vocab.txt",
+          "sizeBytes": 24072,
+          "sha256": "344fbb6b8bf18c57839e924e2c9365434697e0227fac00b88bb4899b78aa594d"
+        }
+      ]
+    },
+    {
+      "modelId": "PADDLE_OCR",
+      "displayName": "PaddleOCR Japanese Mobile (PP-OCRv4)",
+      "version": "PP-OCRv4-japan-3.9.2",
+      "license": "Apache-2.0",
+      "sourceLabel": "PaddlePaddle/PaddleOCR via RapidAI/RapidOCR (DjB314/RapidOCR mirror v3.9.2)",
+      "directoryName": "paddle_ocr",
+      "artifacts": [
+        {
+          "fileName": "ch_PP-OCRv4_det_mobile.onnx",
+          "url": "https://huggingface.co/DjB314/RapidOCR/resolve/main/v3.9.2/onnx/PP-OCRv4/det/ch_PP-OCRv4_det_mobile.onnx",
+          "sizeBytes": 4745517,
+          "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9"
+        },
+        {
+          "fileName": "japan_PP-OCRv4_rec_mobile.onnx",
+          "url": "https://huggingface.co/DjB314/RapidOCR/resolve/main/v3.9.2/onnx/PP-OCRv4/rec/japan_PP-OCRv4_rec_mobile.onnx",
+          "sizeBytes": 9753335,
+          "sha256": "e1075a67dba758ecfc7ebc78a10ae61c95ac8fb66a9c86fab5541e33f085cb7a"
+        },
+        {
+          "fileName": "japan_dict.txt",
+          "url": "https://huggingface.co/DjB314/RapidOCR/resolve/main/v3.9.2/paddle/PP-OCRv4/rec/japan_PP-OCRv4_rec_mobile/japan_dict.txt",
+          "sizeBytes": 17332,
+          "sha256": "1dcfcb41eec90576a945b3084f22ade11ced506e24f14879245b071698f308e8"
+        }
+      ]
+    }
+  ]
+}
